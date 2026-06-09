@@ -28,7 +28,6 @@ I'm a Computer Science student at Queens College, CUNY. I enjoy building databas
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
-[![Tableau](https://img.shields.io/badge/Tableau-4E79A7?style=flat-square&logo=tableau&logoColor=white)](https://www.tableau.com/)
 
 ### Featured Projects
 - **SQLNOIR Business Analytics Investigation** — SQL analytics and reporting.
